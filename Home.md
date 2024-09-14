@@ -7,3 +7,4 @@ Welcome to the wiki-test wiki!
 
 
 
+![image](https://github.com/user-attachments/assets/c3da1ab9-ebc0-470b-a3af-ca767f165c3e)
